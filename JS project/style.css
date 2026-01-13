@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.container {
+  text-align: center;
+  padding: 3rem 4rem;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.6);
+}
+
+.heading {
+  font-size: 3rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.heading span {
+  color: #6cf2c2;
+}
+
+.sub-text {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  opacity: 0.7;
+}
+
+.btn-group {
+  margin-top: 2.5rem;
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 0.9rem 2.2rem;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+  transition: all 0.35s ease;
+}
+
+/* Tic Tac Toe Button */
+.btn.tic {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  box-shadow: 0 10px 25px rgba(37, 117, 252, 0.4);
+}
+
+/* Rock Paper Scissor Button */
+.btn.rps {
+  background: linear-gradient(135deg, #11998e, #38ef7d);
+  box-shadow: 0 10px 25px rgba(56, 239, 125, 0.4);
+}
+
+.btn::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(255,255,255,0.15);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.btn:hover::after {
+  opacity: 1;
+}
+
+.btn:hover {
+  transform: translateY(-6px) scale(1.03);
+}
